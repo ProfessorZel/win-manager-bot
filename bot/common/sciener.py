@@ -67,6 +67,7 @@ async def add_keyboard_password(name: str, pwd: str) -> dict:
                 "keyboardPwdType": 2,
                 "keyboardPwd": pwd,
                 "keyboardPwdName": name,
+                "addType": 2,
                 "date": int(time.time() * 1000),
             },
         )
